@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Srinidhi Akkenapally's portfolio of projects - Proctor AI, Manbhc roadside assistance platform, and data visualization dashboards. Built with React, Node.js, and modern web technologies.">
+    <meta name="keywords" content="projects, portfolio, Proctor AI, Manbhc, ReactJS, NodeJS, Srinidhi, web development">
+    <meta name="author" content="Srinidhi Akkenapally">
+    <meta property="og:title" content="Projects - Srinidhi Akkenapally">
+    <meta property="og:description" content="Explore my portfolio of full-stack web development and AI projects.">
+    <title>Projects - Srinidhi Akkenapally</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header role="banner">
+        <div class="container header-content">
+            <div class="logo">
+                <h1>
+                    <a href="index.html" aria-label="Srinidhi Akkenapally portfolio home">Srinidhi</a>
+                </h1>
+            </div>
+            
+            <nav role="navigation" aria-label="Main navigation">
+                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul id="nav-menu" class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html" aria-current="page">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Page header -->
+        <section class="page-header" aria-labelledby="page-title">
+            <div class="container">
+                <h1 id="page-title">My Projects</h1>
+                <p class="page-subtitle">Full-stack web development, AI, and data visualization projects</p>
+            </div>
+        </section>
+
+        <!-- Filter and sorting controls -->
+        <section class="projects-filter" aria-labelledby="filter-heading">
+            <div class="container">
+                <h2 id="filter-heading" class="sr-only">Filter projects</h2>
+                <div class="filter-controls" role="group" aria-label="Project category filters">
+                    <button class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+                    <button class="filter-btn" data-filter="fullstack" aria-pressed="false">Full-Stack</button>
+                    <button class="filter-btn" data-filter="ai" aria-pressed="false">AI & ML</button>
+                    <button class="filter-btn" data-filter="data" aria-pressed="false">Data Visualization</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects grid -->
+        <section class="all-projects" aria-labelledby="projects-heading">
+            <div class="container">
+                <h2 id="projects-heading" class="sr-only">Projects list</h2>
+                
+                <div class="projects-grid" role="list">
+                    <!-- Project 1: Proctor AI -->
+                    <article class="project-card" role="listitem" data-category="fullstack ai">
+                        <div class="project-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%232563eb' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='28' fill='white' text-anchor='middle' dy='.3em'%3EProctor AI%3C/text%3E%3C/svg%3E" alt="Proctor AI exam proctoring system">
+                        </div>
+                        <div class="project-content">
+                            <h3>Proctor AI - Exam Proctoring System</h3>
+                            <p>AI-based proctoring system for secure online exams with real-time monitoring, role-based authentication, and analytics dashboards for administrators.</p>
+                            
+                            <div class="project-tags" role="list">
+                                <span class="tag" role="listitem">ReactJS</span>
+                                <span class="tag" role="listitem">NodeJS</span>
+                                <span class="tag" role="listitem">TensorFlow</span>
+                                <span class="tag" role="listitem">SQL</span>
+                            </div>
+                            
+                            <div class="project-meta">
+                                <span class="project-year">May 2025 - June 2025</span>
+                                <span class="project-status">Completed</span>
+                            </div>
+                            
+                            <a href="#" class="project-link" aria-label="View Proctor AI project details">View Project</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Manbhc -->
+                    <article class="project-card" role="listitem" data-category="fullstack">
+                        <div class="project-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%2310b981' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='white' text-anchor='middle' dy='.3em'%3EManbhc Platform%3C/text%3E%3C/svg%3E" alt="Manbhc roadside assistance platform">
+                        </div>
+                        <div class="project-content">
+                            <h3>Manbhc - Real-Time Roadside Assistance</h3>
+                            <p>Full-stack web application connecting customers with verified mechanics using GPS tracking, government ID verification (Aadhaar/PAN), and real-time dashboards.</p>
+                            
+                            <div class="project-tags" role="list">
+                                <span class="tag" role="listitem">React (Vite)</span>
+                                <span class="tag" role="listitem">Supabase</span>
+                                <span class="tag" role="listitem">PostgreSQL</span>
+                                <span class="tag" role="listitem">Tailwind CSS</span>
+                            </div>
+                            
+                            <div class="project-meta">
+                                <span class="project-year">2025</span>
+                                <span class="project-status">Completed</span>
+                            </div>
+                            
+                            <a href="#" class="project-link" aria-label="View Manbhc project details">View Project</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Data Visualization -->
+                    <article class="project-card" role="listitem" data-category="data">
+                        <div class="project-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23f59e0b' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='white' text-anchor='middle' dy='.3em'%3EData Dashboards%3C/text%3E%3C/svg%3E" alt="Data visualization dashboards">
+                        </div>
+                        <div class="project-content">
+                            <h3>Interactive Data Dashboards</h3>
+                            <p>Power BI and Tableau dashboards analyzing business trends and key patterns. Improved decision-making efficiency by 30% through data-driven insights and KPI tracking.</p>
+                            
+                            <div class="project-tags" role="list">
+                                <span class="tag" role="listitem">Power BI</span>
+                                <span class="tag" role="listitem">Tableau</span>
+                                <span class="tag" role="listitem">Data Analysis</span>
+                                <span class="tag" role="listitem">SQL</span>
+                            </div>
+                            
+                            <div class="project-meta">
+                                <span class="project-year">Jan 2025 - Present</span>
+                                <span class="project-status">In Progress</span>
+                            </div>
+                            
+                            <a href="#" class="project-link" aria-label="View data visualization project details">View Project</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to action -->
+        <section class="cta" aria-labelledby="cta-projects">
+            <div class="container">
+                <h2 id="cta-projects">Have a Project in Mind?</h2>
+                <p>I'm always interested in building innovative solutions. Let's collaborate on your next project.</p>
+                <a href="contact.html" class="btn btn-primary btn-large">Start a Conversation</a>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>Navigation</h3>
+                <ul role="list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <ul role="list">
+                    <li><a href="https://github.com/srinidhi" aria-label="Visit my GitHub profile">GitHub</a></li>
+                    <li><a href="https://linkedin.com/in/srinidhi-akkenapally" aria-label="Visit my LinkedIn profile">LinkedIn</a></li>
+                    <li><a href="mailto:akkenapallysrinidhi@gmail.com" aria-label="Send me an email">Email</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul role="list">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="accessibility.html">Accessibility Statement</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Srinidhi Akkenapally. All rights reserved. Built with semantic HTML5 and accessibility best practices.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

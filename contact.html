@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Srinidhi Akkenapally - B.Tech Data Science student and full-stack developer. Get in touch for project inquiries, internships, or collaboration opportunities.">
+    <meta name="keywords" content="contact, Srinidhi, email, inquiry, collaboration, internship">
+    <meta name="author" content="Srinidhi Akkenapally">
+    <meta property="og:title" content="Contact Srinidhi Akkenapally">
+    <meta property="og:description" content="Get in touch with me for project inquiries or collaboration opportunities.">
+    <title>Contact - Srinidhi Akkenapally</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header role="banner">
+        <div class="container header-content">
+            <div class="logo">
+                <h1>
+                    <a href="index.html" aria-label="Srinidhi Akkenapally portfolio home">Srinidhi</a>
+                </h1>
+            </div>
+            
+            <nav role="navigation" aria-label="Main navigation">
+                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul id="nav-menu" class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Page header -->
+        <section class="page-header" aria-labelledby="page-title">
+            <div class="container">
+                <h1 id="page-title">Get In Touch</h1>
+                <p class="page-subtitle">Let's discuss projects, opportunities, or ideas!</p>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section class="contact-section" aria-labelledby="contact-heading">
+            <div class="container">
+                <h2 id="contact-heading" class="sr-only">Contact information and form</h2>
+                
+                <div class="contact-grid">
+                    <!-- Contact information -->
+                    <aside class="contact-info" aria-labelledby="info-heading">
+                        <h2 id="info-heading">Contact Information</h2>
+                        
+                        <article class="contact-method">
+                            <h3>Email</h3>
+                            <p>
+                                <a href="mailto:akkenapallysrinidhi@gmail.com">akkenapallysrinidhi@gmail.com</a>
+                            </p>
+                            <p class="contact-desc">Primary contact method. I respond to all inquiries within 24 hours.</p>
+                        </article>
+
+                        <article class="contact-method">
+                            <h3>Phone</h3>
+                            <p>
+                                <a href="tel:+919392240612">+91 93922 40612</a>
+                            </p>
+                            <p class="contact-desc">Available for calls and quick discussions.</p>
+                        </article>
+
+                        <article class="contact-method">
+                            <h3>Location</h3>
+                            <p>Hyderabad, India</p>
+                            <p class="contact-desc">Currently based in Hyderabad. Open to remote opportunities and internships.</p>
+                        </article>
+
+                        <article class="contact-method">
+                            <h3>Social Media</h3>
+                            <ul role="list">
+                                <li><a href="https://github.com/srinidhi" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                                <li><a href="https://linkedin.com/in/srinidhi-akkenapally" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                            </ul>
+                        </article>
+
+                        <article class="contact-method">
+                            <h3>Response Time</h3>
+                            <p>I aim to respond to all inquiries within 24 business hours.</p>
+                        </article>
+                    </aside>
+
+                    <!-- Contact form -->
+                    <section class="contact-form-section" aria-labelledby="form-heading">
+                        <h2 id="form-heading">Send Me a Message</h2>
+                        
+                        <form id="contact-form" method="POST" action="/api/contact" novalidate aria-label="Contact form">
+                            <!-- Form instructions for screen readers -->
+                            <p class="form-instructions">
+                                <span id="form-req">Required fields are marked with <span aria-label="required">*</span></span>
+                            </p>
+
+                            <!-- Name field -->
+                            <div class="form-group">
+                                <label for="name">
+                                    Full Name
+                                    <span aria-label="required">*</span>
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    required 
+                                    aria-required="true"
+                                    aria-describedby="form-req"
+                                    placeholder="Your Full Name"
+                                >
+                                <span id="name-error" class="error-message" aria-live="polite" role="alert"></span>
+                            </div>
+
+                            <!-- Email field -->
+                            <div class="form-group">
+                                <label for="email">
+                                    Email Address
+                                    <span aria-label="required">*</span>
+                                </label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    required 
+                                    aria-required="true"
+                                    aria-describedby="form-req email-help"
+                                    placeholder="your.email@example.com"
+                                >
+                                <p id="email-help" class="form-help">I'll use this to respond to your inquiry.</p>
+                                <span id="email-error" class="error-message" aria-live="polite" role="alert"></span>
+                            </div>
+
+                            <!-- Phone field -->
+                            <div class="form-group">
+                                <label for="phone">
+                                    Phone Number
+                                    <span class="optional">(Optional)</span>
+                                </label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone" 
+                                    aria-describedby="phone-help"
+                                    placeholder="+91 XXXXX XXXXX"
+                                >
+                                <p id="phone-help" class="form-help">Include country code for international numbers.</p>
+                            </div>
+
+                            <!-- Subject field -->
+                            <div class="form-group">
+                                <label for="subject">
+                                    Subject
+                                    <span aria-label="required">*</span>
+                                </label>
+                                <select 
+                                    id="subject" 
+                                    name="subject" 
+                                    required 
+                                    aria-required="true"
+                                    aria-describedby="form-req"
+                                >
+                                    <option value="">-- Select a subject --</option>
+                                    <option value="inquiry">General Inquiry</option>
+                                    <option value="internship">Internship Opportunity</option>
+                                    <option value="collaboration">Project Collaboration</option>
+                                    <option value="freelance">Freelance Project</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <span id="subject-error" class="error-message" aria-live="polite" role="alert"></span>
+                            </div>
+
+                            <!-- Project Type field -->
+                            <div class="form-group">
+                                <label for="project-type">
+                                    Type of Opportunity
+                                    <span class="optional">(Optional)</span>
+                                </label>
+                                <select id="project-type" name="project-type">
+                                    <option value="">-- Select opportunity type --</option>
+                                    <option value="fullstack">Full-Stack Development</option>
+                                    <option value="frontend">Frontend Development</option>
+                                    <option value="backend">Backend Development</option>
+                                    <option value="dataviz">Data Visualization</option>
+                                    <option value="ml">Machine Learning/AI</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <!-- Service type checkboxes -->
+                            <fieldset>
+                                <legend>Areas of Interest <span class="optional">(Optional)</span></legend>
+                                <div class="checkbox-group" role="group">
+                                    <div class="form-check">
+                                        <input 
+                                            type="checkbox" 
+                                            id="web-dev" 
+                                            name="interests" 
+                                            value="web-development"
+                                        >
+                                        <label for="web-dev">Web Development</label>
+                                    </div>
+                                    
+                                    <div class="form-check">
+                                        <input 
+                                            type="checkbox" 
+                                            id="data-vis" 
+                                            name="interests" 
+                                            value="data-visualization"
+                                        >
+                                        <label for="data-vis">Data Visualization</label>
+                                    </div>
+                                    
+                                    <div class="form-check">
+                                        <input 
+                                            type="checkbox" 
+                                            id="ai-ml" 
+                                            name="interests" 
+                                            value="ai-ml"
+                                        >
+                                        <label for="ai-ml">AI & Machine Learning</label>
+                                    </div>
+                                    
+                                    <div class="form-check">
+                                        <input 
+                                            type="checkbox" 
+                                            id="cloud" 
+                                            name="interests" 
+                                            value="cloud"
+                                        >
+                                        <label for="cloud">Cloud Technologies</label>
+                                    </div>
+                                </div>
+                            </fieldset>
+
+                            <!-- Message field -->
+                            <div class="form-group">
+                                <label for="message">
+                                    Message
+                                    <span aria-label="required">*</span>
+                                </label>
+                                <textarea 
+                                    id="message" 
+                                    name="message" 
+                                    rows="6" 
+                                    required 
+                                    aria-required="true"
+                                    aria-describedby="form-req message-help"
+                                    placeholder="Tell me about your inquiry or project..."
+                                ></textarea>
+                                <p id="message-help" class="form-help">Minimum 10 characters, maximum 2000 characters.</p>
+                                <span id="message-error" class="error-message" aria-live="polite" role="alert"></span>
+                            </div>
+
+                            <!-- Consent checkbox -->
+                            <div class="form-group checkbox-group">
+                                <div class="form-check">
+                                    <input 
+                                        type="checkbox" 
+                                        id="consent" 
+                                        name="consent" 
+                                        required 
+                                        aria-required="true"
+                                        aria-describedby="consent-text"
+                                    >
+                                    <label for="consent">
+                                        I agree to be contacted via email and phone
+                                        <span aria-label="required">*</span>
+                                    </label>
+                                    <p id="consent-text" class="form-help">I will use your information only to respond to your inquiry.</p>
+                                </div>
+                                <span id="consent-error" class="error-message" aria-live="polite" role="alert"></span>
+                            </div>
+
+                            <!-- Form status message -->
+                            <div id="form-status" class="form-status" role="status" aria-live="polite" aria-atomic="true"></div>
+
+                            <!-- Submit button -->
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary btn-large" aria-label="Submit contact form">
+                                    Send Message
+                                </button>
+                                <button type="reset" class="btn btn-secondary" aria-label="Reset contact form">
+                                    Clear Form
+                                </button>
+                            </div>
+
+                            <!-- Privacy notice -->
+                            <p class="privacy-notice">
+                                By submitting this form, you agree to our 
+                                <a href="#">Privacy Policy</a> and 
+                                <a href="#">Terms of Service</a>.
+                            </p>
+                        </form>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ section -->
+        <section class="faq" aria-labelledby="faq-heading">
+            <div class="container">
+                <h2 id="faq-heading">Frequently Asked Questions</h2>
+                
+                <div class="faq-list" role="list">
+                    <article class="faq-item" role="listitem">
+                        <button class="faq-button" aria-expanded="false" aria-controls="faq-answer-1">
+                            How quickly will you respond to my inquiry?
+                        </button>
+                        <div id="faq-answer-1" class="faq-answer" hidden>
+                            <p>I aim to respond to all inquiries within 24 business hours. For urgent matters, please call my phone number directly.</p>
+                        </div>
+                    </article>
+
+                    <article class="faq-item" role="listitem">
+                        <button class="faq-button" aria-expanded="false" aria-controls="faq-answer-2">
+                            What is your typical project timeline?
+                        </button>
+                        <div id="faq-answer-2" class="faq-answer" hidden>
+                            <p>Project timelines vary based on scope and complexity. I'll provide a detailed estimate during our initial consultation.</p>
+                        </div>
+                    </article>
+
+                    <article class="faq-item" role="listitem">
+                        <button class="faq-button" aria-expanded="false" aria-controls="faq-answer-3">
+                            Do you offer fixed-price or hourly billing?
+                        </button>
+                        <div id="faq-answer-3" class="faq-answer" hidden>
+                            <p>I offer both fixed-price projects and hourly consulting, depending on your needs and project requirements.</p>
+                        </div>
+                    </article>
+
+                    <article class="faq-item" role="listitem">
+                        <button class="faq-button" aria-expanded="false" aria-controls="faq-answer-4">
+                            Can you help with existing website accessibility?
+                        </button>
+                        <div id="faq-answer-4" class="faq-answer" hidden>
+                            <p>Absolutely! I offer comprehensive accessibility audits and remediation services to bring existing websites into WCAG compliance.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>Navigation</h3>
+                <ul role="list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <ul role="list">
+                    <li><a href="https://github.com/srinidhi" aria-label="Visit my GitHub profile">GitHub</a></li>
+                    <li><a href="https://linkedin.com/in/srinidhi-akkenapally" aria-label="Visit my LinkedIn profile">LinkedIn</a></li>
+                    <li><a href="mailto:akkenapallysrinidhi@gmail.com" aria-label="Send me an email">Email</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul role="list">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="accessibility.html">Accessibility Statement</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Srinidhi Akkenapally. All rights reserved. Built with semantic HTML5 and accessibility best practices.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
